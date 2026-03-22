@@ -14,11 +14,6 @@
     </div>
 
     <div class="pill controls">
-      <label>
-        <span>Energía</span>
-        <input id="speed" type="range" min="0.7" max="2.6" step="0.01" value="1.25">
-      </label>
-
       <button id="playBtn">Iniciar audio</button>
       <button id="camBtn">Activar cámara</button>
       <button id="restart">Reiniciar</button>
@@ -26,12 +21,10 @@
   </div>
 
   <div class="hint" id="hint">
-    Haz click o mueve el cursor. Activa audio y cámara para una respuesta total del espacio.
+    Haz click en iniciar audio y activar cámara.
   </div>
 
   <audio id="audio" src="./speed-of-sound.mp3" preload="auto" crossorigin="anonymous"></audio>
-
-  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
